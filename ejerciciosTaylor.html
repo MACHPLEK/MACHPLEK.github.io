@@ -132,158 +132,141 @@
                     La aproximación obtenida es e<sup>1.2</sup> ≈ 3.3216 (con 4 decimales).
                 </div>
             </article>
+            
+<!-- TAYLOR - EJERCICIO 2 -->
+<article class="ejercicio-abierto">
+    <h3>Ejercicio 2</h3>
 
-            <!-- TAYLOR EJERCICIO 2 -->
-            <article class="ejercicio-abierto">
-                <h3>Ejercicio 2</h3>
-                <p>
-                    Sustituir x = 1.2 para aproximar ln(1.5) y calcular el error porcentual mediante Newton-Raphson:
-                </p>
-                <div class="funcion-ejercicio">
-                    f(x) = e<sup>x</sup> - x, &nbsp;&nbsp;&nbsp; f'(x) = e<sup>x</sup> - 1
-                </div>
-                <p><strong>Valor inicial:</strong> x<sub>0</sub> = 1.200000</p>
+    <p>
+        Calcula el polinomio de Taylor de cuarto grado centrado en a = 1 para aproximar ln(1.5) y determina el error absoluto.
+    </p>
 
-                <h4>Tabla de iteraciones</h4>
-                <table class="tabla-ejercicio">
-                    <thead>
-                        <tr>
-                            <th>n</th>
-                            <th>x<sub>n</sub></th>
-                            <th>f(x<sub>n</sub>)</th>
-                            <th>f'(x<sub>n</sub>)</th>
-                            <th>x<sub>n+1</sub></th>
-                            <th>Error %</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>0</td>
-                            <td>1.200000</td>
-                            <td>2.12012</td>
-                            <td>2.32012</td>
-                            <td>0.28634</td>
-                            <td>317.18%</td>
-                        </tr>
-                        <tr>
-                            <td>1</td>
-                            <td>0.28634</td>
-                            <td>-0.04113</td>
-                            <td>0.33041</td>
-                            <td>0.41060</td>
-                            <td>30.27%</td>
-                        </tr>
-                        <tr>
-                            <td>2</td>
-                            <td>0.41060</td>
-                            <td>-0.00643</td>
-                            <td>0.50692</td>
-                            <td>0.42343</td>
-                            <td>2.89%</td>
-                        </tr>
-                        <tr>
-                            <td>3</td>
-                            <td>0.42343</td>
-                            <td>-0.00021</td>
-                            <td>0.52837</td>
-                            <td>0.42382</td>
-                            <td>0.09%</td>
-                        </tr>
-                        <tr>
-                            <td>4</td>
-                            <td>0.42382</td>
-                            <td>-0.0000007</td>
-                            <td>0.52886</td>
-                            <td>0.42382</td>
-                            <td>0.0003%</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <div class="resultado-ejercicio">
-                    <strong>Resultado:</strong>
-                    ln(1.5) ≈ 0.42382 con un error porcentual de ≈ 0.0003%.
-                </div>
-            </article>
+    <div class="funcion-ejercicio">
+        f(x) = ln(x)
+    </div>
 
-            <!-- TAYLOR EJERCICIO 3 -->
-            <article class="ejercicio-abierto">
-                <h3>Ejercicio 3</h3>
-                <p>
-                    Quinto grado centrado en a = 7&pi; / 4, para aproximar Sin(7&pi; / 3).
-                </p>
-                <div class="funcion-ejercicio">
-                    f(x) = Sin(x) - 0.8660
-                </div>
-                <p><strong>Intervalo inicial:</strong> [1.047, 1.048] (alrededor de &pi; / 3)</p>
+    <p><strong>Grado:</strong> n = 4</p>
+    <p><strong>Centro:</strong> a = 1 | <strong>Evaluar en:</strong> x = 1.5 (Δ = 0.5)</p>
 
-                <h4>Tabla de iteraciones (Método de bisección)</h4>
-                <table class="tabla-ejercicio">
-                    <thead>
-                        <tr>
-                            <th>n</th>
-                            <th>a<sub>n</sub> (rad)</th>
-                            <th>b<sub>n</sub> (rad)</th>
-                            <th>c<sub>n</sub> (rad)</th>
-                            <th>f(c<sub>n</sub>)</th>
-                            <th>Error</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>1</td>
-                            <td>1.0470</td>
-                            <td>1.0480</td>
-                            <td>1.0475</td>
-                            <td>-0.00010</td>
-                            <td>0.0005</td>
-                        </tr>
-                        <tr>
-                            <td>2</td>
-                            <td>1.0475</td>
-                            <td>1.0480</td>
-                            <td>1.04775</td>
-                            <td>0.00015</td>
-                            <td>0.00025</td>
-                        </tr>
-                        <tr>
-                            <td>3</td>
-                            <td>1.0475</td>
-                            <td>1.04775</td>
-                            <td>1.047625</td>
-                            <td>0.000025</td>
-                            <td>0.000125</td>
-                        </tr>
-                        <tr>
-                            <td>4</td>
-                            <td>1.0475</td>
-                            <td>1.047625</td>
-                            <td>1.0475625</td>
-                            <td>-0.0000375</td>
-                            <td>0.0000625</td>
-                        </tr>
-                        <tr>
-                            <td>5</td>
-                            <td>1.0475625</td>
-                            <td>1.047625</td>
-                            <td>1.04759375</td>
-                            <td>-0.00000625</td>
-                            <td>0.00003125</td>
-                        </tr>
-                        <tr>
-                            <td>6</td>
-                            <td>1.04759375</td>
-                            <td>1.047625</td>
-                            <td>1.047609375</td>
-                            <td>0.000009375</td>
-                            <td>0.000015625</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <div class="resultado-ejercicio">
-                    <strong>Resultado:</strong>
-                    Sin(7&pi; / 3) ≈ 0.8660 (con 6 iteraciones, error ≈ 0.00149%).
-                </div>
-            </article>
+    <h4>Polinomio de Taylor</h4>
+    <p>P₄(x) = (x - 1) - (1/2)(x - 1)² + (1/3)(x - 1)³ - (1/4)(x - 1)⁴</p>
+
+    <h4>Tabla de derivadas y términos</h4>
+    <div class="tabla-ejercicio">
+        <table>
+            <thead>
+                <tr>
+                    <th>k</th>
+                    <th>f⁽ᵏ⁾(1)</th>
+                    <th>f⁽ᵏ⁾(1) / k!</th>
+                    <th>Término en x = 1.5</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>0</td><td>0</td><td>0.000000</td><td>0.000000</td></tr>
+                <tr><td>1</td><td>1</td><td>1.000000</td><td>0.500000</td></tr>
+                <tr><td>2</td><td>-1</td><td>-0.500000</td><td>-0.125000</td></tr>
+                <tr><td>3</td><td>2</td><td>0.333333</td><td>0.041667</td></tr>
+                <tr><td>4</td><td>-6</td><td>-0.250000</td><td>-0.015625</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="resultado-ejercicio">
+        <strong>Conclusión:</strong>
+        La aproximación obtenida es P₄(1.5) ≈ 0.401042 frente al valor exacto ln(1.5) ≈ 0.405465, con un error absoluto eₐ ≈ 0.004423.
+    </div>
+</article>
+
+<!-- TAYLOR - EJERCICIO 3 -->
+<article class="ejercicio-abierto">
+    <h3>Ejercicio 3</h3>
+
+    <p>
+        Calcula el polinomio de Taylor de quinto grado centrado en a = π/4 para aproximar sen(π/3) en radianes.
+    </p>
+
+    <div class="funcion-ejercicio">
+        f(x) = sen(x)
+    </div>
+
+    <p><strong>Grado:</strong> n = 5</p>
+    <p><strong>Centro:</strong> a = π/4 | <strong>Evaluar en:</strong> x = π/3 (Δ = π/12 ≈ 0.261799 rad)</p>
+
+    <h4>Polinomio de Taylor</h4>
+    <p>P₅(x) = (√2/2) [1 + (x - π/4) - (1/2!)(x - π/4)² - (1/3!)(x - π/4)³ + (1/4!)(x - π/4)⁴ + (1/5!)(x - π/4)⁵]</p>
+
+    <h4>Tabla de derivadas y términos</h4>
+    <div class="tabla-ejercicio">
+        <table>
+            <thead>
+                <tr>
+                    <th>k</th>
+                    <th>f⁽ᵏ⁾(π/4)</th>
+                    <th>f⁽ᵏ⁾(π/4) / k!</th>
+                    <th>Término en x = π/3</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>0</td><td>√2/2</td><td>0.707107</td><td>0.707107</td></tr>
+                <tr><td>1</td><td>√2/2</td><td>0.707107</td><td>0.185131</td></tr>
+                <tr><td>2</td><td>-√2/2</td><td>-0.353553</td><td>-0.024232</td></tr>
+                <tr><td>3</td><td>-√2/2</td><td>-0.117851</td><td>-0.002115</td></tr>
+                <tr><td>4</td><td>√2/2</td><td>0.029463</td><td>0.000138</td></tr>
+                <tr><td>5</td><td>√2/2</td><td>0.005893</td><td>0.000007</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="resultado-ejercicio">
+        <strong>Conclusión:</strong>
+        La aproximación obtenida con grado 5 es P₅(π/3) ≈ 0.866025 frente al valor exacto √3/2 ≈ 0.8660254 (error absoluto eₐ ≈ 0.0000004).
+    </div>
+</article>
+
+<!-- TAYLOR - EJERCICIO 4 -->
+<article class="ejercicio-abierto">
+    <h3>Ejercicio 4</h3>
+
+    <p>
+        Calcula las aproximaciones de ln(3) desde grado 1 hasta grado 6 centradas en a = 2 y analiza cómo cambia el error relativo porcentual.
+    </p>
+
+    <div class="funcion-ejercicio">
+        f(x) = ln(x)
+    </div>
+
+    <p><strong>Grado:</strong> Desde n = 1 hasta n = 6</p>
+    <p><strong>Centro:</strong> a = 2 | <strong>Evaluar en:</strong> x = 3 (Δ = 1)</p>
+
+    <h4>Tabla de evolución desde grado 1 hasta grado 6</h4>
+    <div class="tabla-ejercicio">
+        <table>
+            <thead>
+                <tr>
+                    <th>Grado (n)</th>
+                    <th>Aproximación Pₙ(3)</th>
+                    <th>Error absoluto (eₐ)</th>
+                    <th>Error rel. porcentual (eᵣ%)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>1.193147</td><td>0.094535</td><td>8.6049%</td></tr>
+                <tr><td>2</td><td>1.068147</td><td>0.030465</td><td>2.7731%</td></tr>
+                <tr><td>3</td><td>1.109814</td><td>0.011202</td><td>1.0196%</td></tr>
+                <tr><td>4</td><td>1.094189</td><td>0.004423</td><td>0.4026%</td></tr>
+                <tr><td>5</td><td>1.100439</td><td>0.001827</td><td>0.1663%</td></tr>
+                <tr><td>6</td><td>1.097835</td><td>0.000778</td><td>0.0708%</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="resultado-ejercicio">
+        <strong>Conclusión:</strong>
+        Al aumentar el grado de 1 a 6, el error relativo porcentual disminuye de 8.6049% a 0.0708% porque Δ = 1 está dentro del radio de convergencia (|Δ| &lt; 2) y cada término aporta una corrección menor, oscilando alrededor de ln(3) ≈ 1.098612 por la alternancia de signos de las derivadas.
+    </div>
+</article>
+          
 
             <!-- TAYLOR EJERCICIO 5 (Cuarto grado, f(x) = 1/x) -->
             <article class="ejercicio-abierto">
