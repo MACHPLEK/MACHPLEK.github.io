@@ -1,4 +1,67 @@
 
+// Funcion para calcular automaticamente los valores de f(x)
+function rellenarValoresFuncion() {
+
+    const expresion = document.getElementById("funcionLagrange").value.trim();
+    const mensaje = document.getElementById("mensaje");
+
+    mensaje.innerHTML = "";
+
+    // Revisamos que se haya escrito una funcion
+    if (expresion === "") {
+        mensaje.innerHTML =
+            "<p class='text-danger'>Escribe la funcion que deseas evaluar.</p>";
+        return;
+    }
+
+    const entradasX = document.querySelectorAll(".dato-x");
+    const entradasY = document.querySelectorAll(".dato-y");
+
+    // Primero revisamos que todos los valores de x esten completos
+    for (let i = 0; i < entradasX.length; i++) {
+
+        if (entradasX[i].value.trim() === "") {
+            mensaje.innerHTML =
+                `<p class='text-danger'>Introduce el valor de x del punto ${i + 1}.</p>`;
+            return;
+        }
+    }
+
+    // Evaluamos la funcion en cada valor de x
+    try {
+
+        const resultados = [];
+
+        for (let i = 0; i < entradasX.length; i++) {
+
+            const x = Number(entradasX[i].value);
+
+            const resultado = math.evaluate(expresion, { x: x });
+
+            if (typeof resultado !== "number" || !Number.isFinite(resultado)) {
+                throw new Error("Resultado no valido");
+            }
+
+            resultados.push(resultado);
+        }
+
+        // Colocamos los resultados en la tabla
+        for (let i = 0; i < entradasY.length; i++) {
+            entradasY[i].value = resultados[i];
+        }
+
+        mensaje.innerHTML =
+            "<p style='color:#1677b8;'>Los valores de f(x) se calcularon correctamente.</p>";
+
+    } catch (error) {
+
+        mensaje.innerHTML =
+            "<p class='text-danger'>La funcion no es valida o no se pudo evaluar.</p>";
+
+    }
+}
+
+
 // Funcion para agregar un nuevo punto
 function agregarPunto() {
 
@@ -49,7 +112,7 @@ function eliminarPunto(boton) {
 }
 
 
-// Actualizamos los numeros de los puntos
+// Actualizamos la numeracion de los puntos
 function actualizarNumeracion() {
 
     const filas = document.querySelectorAll("#cuerpoPuntos tr");
@@ -63,6 +126,12 @@ function actualizarNumeracion() {
         if (boton) {
             boton.disabled = filas.length <= 2;
         }
+
+        const entradaX = fila.querySelector(".dato-x");
+        const entradaY = fila.querySelector(".dato-y");
+
+        entradaX.placeholder = `x${indice}`;
+        entradaY.placeholder = `f(x${indice})`;
 
     });
 }
