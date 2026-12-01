@@ -368,16 +368,9 @@
                     El valor aproximado es e<sup>1.1</sup> ≈ 3.3534 con un error relativo E<sub>r</sub> ≈ 0.00227.
                 </div>
             </article>
-
-            <!-- ========================================== -->
-<!-- MÉTODO DE TAYLOR                           -->
-<!-- ========================================== -->
-<section class="ejercicios-abiertos">
-    <h2>Método de Taylor</h2>
-
     <!-- TAYLOR - EJERCICIO 1 -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicio 1</h3>
+        <h3>Ejercicio 8</h3>
 
         <p>
             Calcula el polinomio de Taylor de cuarto grado centrado en a = 2 para aproximar f(2.3).
@@ -422,7 +415,7 @@
 
     <!-- TAYLOR - EJERCICIO 2 -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicio 2</h3>
+        <h3>Ejercicio 9</h3>
 
         <p>
             Calcula el polinomio de Taylor de quinto grado centrado en a = 2 para aproximar ln(2.6).
@@ -468,7 +461,7 @@
 
     <!-- TAYLOR - EJERCICIO 3 -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicio 3</h3>
+        <h3>Ejercicio 10</h3>
 
         <p>
             Calcula el polinomio de Taylor de cuarto grado centrado en a = 3 para aproximar √4.5.
@@ -513,7 +506,7 @@
 
     <!-- TAYLOR - EJERCICIO 4 -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicio 4</h3>
+        <h3>Ejercicio 11</h3>
 
         <p>
             Calcula el polinomio de Taylor de quinto grado centrado en a = 1 para aproximar e²·⁴.
@@ -559,7 +552,7 @@
 
     <!-- TAYLOR - EJERCICIO 5 -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicio 5</h3>
+        <h3>Ejercicio 12</h3>
 
         <p>
             Calcula el polinomio de Taylor de cuarto grado centrado en a = 2 y utilízalo para aproximar f(2.4) = 1 / 2.4.
@@ -604,7 +597,7 @@
 
     <!-- TAYLOR - EJERCICIO 6 -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicio 6</h3>
+        <h3>Ejercicio 13</h3>
 
         <p>
             Calcula el polinomio de Taylor de cuarto grado centrado en a = 1 para aproximar ln(2.5).
@@ -649,7 +642,7 @@
 
     <!-- TAYLOR - EJERCICIO 7 -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicio 7</h3>
+        <h3>Ejercicio 14</h3>
 
         <p>
             Calcula el polinomio de Taylor de cuarto grado centrado en a = 1 para aproximar e¹·²¹.
@@ -694,7 +687,7 @@
 
     <!-- TAYLOR - EJERCICIO 8 -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicio 8</h3>
+        <h3>Ejercicio 15</h3>
 
         <p>
             Calcula el polinomio de Taylor de quinto grado centrado en a = π/6 para aproximar sen(2π/5).
@@ -737,95 +730,9 @@
         </div>
     </article>
 
-    <!-- TAYLOR - EJERCICIO 9 (VERSIÓN A: ln 3.5) -->
-    <article class="ejercicio-abierto">
-        <h3>Ejercicio 9 (Versión A: ln(3.5))</h3>
-
-        <p>
-            Calcula las aproximaciones P₂(3.5), P₄(3.5) y P₆(3.5) centradas en a = 2, determina el error absoluto y establece la cota del error de truncamiento para P₆.
-        </p>
-
-        <div class="funcion-ejercicio">
-            f(x) = ln(x)
-        </div>
-
-        <p><strong>Grado:</strong> n = 6 (comparando n = 2, 4, 6)</p>
-        <p><strong>Centro:</strong> a = 2 | <strong>Evaluar en:</strong> x = 3.5 (Δ = 1.5)</p>
-
-        <h4>Cota del error de truncamiento para P₆</h4>
-        <p>|R₆(3.5)| ≤ [f⁽⁷⁾(2) / 7!] · (1.5)⁷ = [(720 / 128) / 5040] · 17.085938 ≈ 0.019069</p>
-
-        <h4>Tabla comparativa de aproximaciones</h4>
-        <div class="tabla-ejercicio">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Polinomio</th>
-                        <th>Aproximación</th>
-                        <th>Valor exacto</th>
-                        <th>Error absoluto (eₐ)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td>P₂(3.5)</td><td>1.161897</td><td>1.252763</td><td>0.090866</td></tr>
-                    <tr><td>P₄(3.5)</td><td>1.223421</td><td>1.252763</td><td>0.029342</td></tr>
-                    <tr><td>P₆(3.5)</td><td>1.241218</td><td>1.252763</td><td>0.011545</td></tr>
-                </tbody>
-            </table>
-        </div>
-
-        <div class="resultado-ejercicio">
-            <strong>Conclusión:</strong>
-            Al aumentar el grado mejora la precisión porque se incorporan derivadas de orden superior que ajustan mejor la curvatura de ln(x); la cota del error de truncamiento para P₆ es ≈ 0.019069.
-        </div>
-    </article>
-
-    <!-- TAYLOR - EJERCICIO 9 (VERSIÓN B: ln 3) -->
-    <article class="ejercicio-abierto">
-        <h3>Ejercicio 9 (Versión B: ln(3))</h3>
-
-        <p>
-            Calcula las aproximaciones de ln(3) desde grado 1 hasta grado 6 centradas en a = 2 y justifica por qué cambia el error relativo porcentual.
-        </p>
-
-        <div class="funcion-ejercicio">
-            f(x) = ln(x)
-        </div>
-
-        <p><strong>Grado:</strong> Desde n = 1 hasta n = 6</p>
-        <p><strong>Centro:</strong> a = 2 | <strong>Evaluar en:</strong> x = 3 (Δ = 1)</p>
-
-        <h4>Tabla de evolución desde grado 1 hasta grado 6</h4>
-        <div class="tabla-ejercicio">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Grado (n)</th>
-                        <th>Aproximación Pₙ(3)</th>
-                        <th>Error absoluto (eₐ)</th>
-                        <th>Error rel. porcentual (eᵣ%)</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td>1</td><td>1.193147</td><td>0.094535</td><td>8.6049%</td></tr>
-                    <tr><td>2</td><td>1.068147</td><td>0.030465</td><td>2.7731%</td></tr>
-                    <tr><td>3</td><td>1.109814</td><td>0.011202</td><td>1.0196%</td></tr>
-                    <tr><td>4</td><td>1.094189</td><td>0.004423</td><td>0.4026%</td></tr>
-                    <tr><td>5</td><td>1.100439</td><td>0.001827</td><td>0.1663%</td></tr>
-                    <tr><td>6</td><td>1.097835</td><td>0.000778</td><td>0.0708%</td></tr>
-                </tbody>
-            </table>
-        </div>
-
-        <div class="resultado-ejercicio">
-            <strong>Conclusión:</strong>
-            El error relativo porcentual disminuye progresivamente porque Δ = 1 está dentro del radio de convergencia (|Δ| &lt; 2) y cada término adicional se reduce en magnitud, oscilando por encima y por debajo de ln(3) ≈ 1.098612 debido a la alternancia de signos de las derivadas.
-        </div>
-    </article>
-
     <!-- TAYLOR - EJERCICIO 10 (HOJA) -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicio 10 (Hoja)</h3>
+        <h3>Ejercicio 16</h3>
 
         <p>
             Calcula el polinomio de Taylor de cuarto grado centrado en a = 1 para aproximar f(1.2).
@@ -870,7 +777,7 @@
 
     <!-- TAYLOR - EJERCICIOS ADICIONALES (3 INCISOS) -->
     <article class="ejercicio-abierto">
-        <h3>Ejercicios adicionales (Pizarra de 3 incisos)</h3>
+        <h3>Ejercicio 17</h3>
 
         <p>
             Aproximaciones mediante polinomios de Taylor: (1) eˣ tercer orden en a = 1 para e¹·², (2) ln(x) cuarto grado en a = 1 para ln(1.5), (3) sen(x) quinto grado en a = π/4 para sen(π/3) en radianes.
