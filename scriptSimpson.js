@@ -82,6 +82,9 @@ function calcularSimpson() {
 
     const tabla = document.getElementById("tablaResultados");
 
+    // Guardamos los puntos para la grafica
+    const puntosGrafica = [];
+
     // Comenzamos las evaluaciones
     for (let i = 0; i <= n; i++) {
 
@@ -126,6 +129,14 @@ function calcularSimpson() {
 
         suma += producto;
 
+        // Guardamos el punto para mostrarlo en la grafica
+        if (Number.isFinite(fxi)) {
+            puntosGrafica.push({
+                x: xi,
+                y: fxi
+            });
+        }
+
         // Creamos una fila para la tabla
         const fila = document.createElement("tr");
 
@@ -168,6 +179,33 @@ function calcularSimpson() {
 
     document.getElementById("resultadoIntegral").textContent =
         formatearNumero(resultadoFinal);
+
+    // Generamos los puntos de la funcion para dibujar la curva
+    const muestrasFuncion = generarMuestrasFuncion(
+        (x) => funcion.evaluate({ x: x }),
+        a,
+        b
+    );
+
+    // Dibujamos la grafica del metodo de Simpson
+    dibujarGraficaNumerica("Grafica del metodo de Simpson", [
+        {
+            label: "Funcion f(x)",
+            data: muestrasFuncion,
+            showLine: true,
+            pointRadius: 0,
+            borderColor: "#174ea6",
+            borderWidth: 2
+        },
+        {
+            label: "Puntos evaluados",
+            data: puntosGrafica,
+            showLine: false,
+            pointRadius: 5,
+            backgroundColor: "#e67e22",
+            borderColor: "#e67e22"
+        }
+    ]);
 }
 
 // Formato de los numeros
