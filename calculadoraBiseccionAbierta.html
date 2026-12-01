@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,9 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejercicios</title>
 
-    <!--Iconos super prime-->
+    <!-- Iconos -->
     <script src="https://kit.fontawesome.com/edc6a50afa.js" crossorigin="anonymous"></script>
-
 
     <link rel="stylesheet" href="./css/bootstrap.min.css">
     <link rel="stylesheet" href="./style.css">
@@ -16,65 +16,68 @@
 
 <body>
 
-   <!--Empieza el Navbar, no mover de lugar-->
+    <!-- Empieza el Navbar, no mover de lugar -->
 
     <nav class="navbar navbar-expand-lg" style="background-color: #000000;">
         <div class="container-fluid">
 
-            <!--Nombre del equipo-->
+            <!-- Nombre del equipo -->
             <a class="navbar-brand" href="./index.html">
                 <img src="./imagenes/Los_Telekirkies.png" alt="Los Telekirkies" width="200" height="70">
             </a>
 
-            <!--botones-->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
-                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <!-- Botones -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false"
+                aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse" id="navbarNavDropdown">
 
-                <!--lista de los botones-->
-            <ul class="navbar-nav">
+                <!-- Lista de los botones -->
+                <ul class="navbar-nav">
 
-                <li class="nav-item">
-                    <a class="nav-link" href="./index.html">
-                        Inicio
-                    </a>
-                </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">
+                            Inicio
+                        </a>
+                    </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="./ejercicios-menu.html">
-                        Ejercicios
-                    </a>
-                </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./ejercicios-menu.html">
+                            Ejercicios
+                        </a>
+                    </li>
 
-                <li class="nav-item">
-                    <a class="nav-link active" href="./index.html#calculadoras">
-                        Calculadora
-                    </a>
-                </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./index.html#calculadoras">
+                            Calculadora
+                        </a>
+                    </li>
 
-             
+                    <li class="nav-item">
+                        <a class="nav-link" href="./errores.html">
+                            Errores
+                        </a>
+                    </li>
 
-                <li class="nav-item">
-                    <a class="nav-link" href="./errores.html">
-                        Errores
-                    </a>
-                </li>
-
-            </ul>
+                </ul>
             </div>
         </div>
 
         <div class="redes-sociales">
-            <a href="https://www.facebook.com/share/19FYYNyHim/" class="red-social facebook" target="_blank">
+            <a href="https://www.facebook.com/share/19FYYNyHim/"
+                class="red-social facebook" target="_blank">
                 <i class="fa-brands fa-facebook-f"></i>
             </a>
+
             <a href="https://www.instagram.com/numerica.exe?utm_source=ig_web_button_share_sheet&stkn=ZDNlZDc0MzIxNw=="
                 class="red-social instagram" target="_blank">
                 <i class="fa-brands fa-instagram"></i>
             </a>
+
             <a href="#" class="red-social youtube" target="_blank">
                 <i class="fa-brands fa-youtube"></i>
             </a>
@@ -83,121 +86,187 @@
 
     <br>
     <br>
-    
+
     <!-- CALCULADORA BISECCIÓN ABIERTA -->
+
     <section class="calculadora">
+
         <h2>Método de Bisección Abierta</h2>
+
         <p class="descripcion">
             Introduce la función despejada g(x) y la función original f(x) para evaluar la convergencia.
         </p>
 
-    <!-- f(x) -->
-     <div class="campo funcion-campo">
-        <label for="funcion">Función despejada g(x)</label>
-        <input type="text" id="funcion" placeholder="Ejemplo: (2*x^2 + 3)^(1/3)">
+        <!-- Función despejada g(x) -->
 
-        <!-- BOTONES DE FUNCIONES -->
-        <div class="botones-funciones">
-            <button type="button" onclick="agregarTexto('funcion', 'sin(')"> sen </button>
-            <button type="button" onclick="agregarTexto('funcion', 'cos(')"> cos </button>
-            <button type="button" onclick="agregarTexto('funcion', 'tan(')"> tan </button>
-            <button type="button" onclick="agregarTexto('funcion', 'e^x')"> eˣ </button>
-            <button type="button" onclick="agregarTexto('funcion', 'sqrt(')"> √ </button>
-            <button type="button" onclick="agregarTexto('funcion', 'ln(')"> ln </button>
-            <button type="button" onclick="agregarTexto('funcion', 'log(')"> log </button>
-            <button type="button" onclick="agregarTexto('funcion', 'x^2')"> x² </button>
-        </div>
-    </div>
+        <div class="campo funcion-campo">
 
-    <!-- g(x) -->
-    <div class="campo">
-        <label for="funcionF">Función original f(x) (Opcional, para verificar g(x) = 0)</label>
-        <input type="text" id="funcionF" placeholder="Ejemplo: x^3 - 2*x^2 - 3">
-    </div>
-    <!-- Datos -->
-     <div class="formulario">
-        <div class="campo">
-            <label for="a"> Valor inicial (x₀) </label>
-            <input type="number" id="x0" placeholder="Ejemplo: 1" step="any">
+            <label for="funcion">Función despejada g(x)</label>
+
+            <input type="text" id="funcion"
+                placeholder="Ejemplo: (2*x^2 + 3)^(1/3)">
+
+            <!-- Botones de funciones -->
+
+            <div class="botones-funciones">
+
+                <button type="button" onclick="agregarTexto('funcion', 'sin(')">sen</button>
+                <button type="button" onclick="agregarTexto('funcion', 'cos(')">cos</button>
+                <button type="button" onclick="agregarTexto('funcion', 'tan(')">tan</button>
+                <button type="button" onclick="agregarTexto('funcion', 'e^x')">eˣ</button>
+                <button type="button" onclick="agregarTexto('funcion', 'sqrt(')">√</button>
+                <button type="button" onclick="agregarTexto('funcion', 'ln(')">ln</button>
+                <button type="button" onclick="agregarTexto('funcion', 'log(')">log</button>
+                <button type="button" onclick="agregarTexto('funcion', 'x^2')">x²</button>
+
+            </div>
         </div>
 
-        <!--Tolerancia-->
-        <div class="campo">
-            <label for="tolerancia"> Tolerancia (%) </label>
-            <input type="number" id="tolerancia" placeholder="Predeterminada: 0.01" step="any">
-        </div>
+        <!-- Función original f(x) -->
 
         <div class="campo">
-            <label for="maxIteraciones"> Máximo de iteraciones </label>
-            <input type="number" id="maxIteraciones" placeholder="Predeterminado: 100" min="1">
+
+            <label for="funcionF">
+                Función original f(x) (Opcional, para verificar g(x) = 0)
+            </label>
+
+            <input type="text" id="funcionF"
+                placeholder="Ejemplo: x^3 - 2*x^2 - 3">
+
         </div>
 
-        <button type="button" onclick="calcularBiseccionAbierta()"> CALCULAR </button>
-    </div>
+        <!-- Datos -->
 
-    <!-- Mesj -->
-    <div id="mensaje"></div>
+        <div class="formulario">
 
-    <!-- Resultado -->
-    <div id="resultado" class="resultado" style="display: none;">
-        <h3>Resultado</h3>
-        <p>
-            <strong>Estado:</strong>
-            <span id="estadoConvergencia"></span>
-        </p>
-        <p>
-            <strong>Raíz aproximada (x):</strong>
-            <span id="raiz"></span>
-        </p>
-        <p>
-            <strong>Iteraciones:</strong>
-            <span id="numeroIteraciones"></span>
-        </p>
-        <p>
-            <strong>Error final:</strong>
-            <span id="errorFinal"></span>
-        </p>
-    </div>
+            <div class="campo">
 
-    <!-- Tabla de resultados -->
-     <div class="tabla-container">
-        <table id="tablaBiseccion">
-            <thead>
-                <tr>
-                    <th>n</th>
-                    <th>xₙ</th>
-                    <th>g(xₙ)</th>
-                    <th>Error (%)</th>
-                </tr>
-            </thead>
-            <tbody id="tablaResultados"></tbody>
-        </table>
-    </div>
-</section>
+                <label for="x0">Valor inicial (x₀)</label>
+
+                <input type="number" id="x0"
+                    placeholder="Ejemplo: 1" step="any">
+
+            </div>
+
+            <!-- Tolerancia -->
+
+            <div class="campo">
+
+                <label for="tolerancia">Tolerancia (%)</label>
+
+                <input type="number" id="tolerancia"
+                    placeholder="Predeterminada: 0.01" step="any">
+
+            </div>
+
+            <div class="campo">
+
+                <label for="maxIteraciones">Máximo de iteraciones</label>
+
+                <input type="number" id="maxIteraciones"
+                    placeholder="Predeterminado: 100" min="1">
+
+            </div>
+
+            <button type="button" onclick="calcularBiseccionAbierta()">
+                CALCULAR
+            </button>
+
+        </div>
+
+        <!-- Mensaje -->
+
+        <div id="mensaje"></div>
+
+        <!-- Resultado -->
+
+        <div id="resultado" class="resultado" style="display: none;">
+
+            <h3>Resultado</h3>
+
+            <p>
+                <strong>Estado:</strong>
+                <span id="estadoConvergencia"></span>
+            </p>
+
+            <p>
+                <strong>Raíz aproximada (x):</strong>
+                <span id="raiz"></span>
+            </p>
+
+            <p>
+                <strong>Iteraciones:</strong>
+                <span id="numeroIteraciones"></span>
+            </p>
+
+            <p>
+                <strong>Error final:</strong>
+                <span id="errorFinal"></span>
+            </p>
+
+        </div>
+
+        <!-- Tabla de resultados -->
+
+        <div class="tabla-container">
+
+            <table id="tablaBiseccion">
+
+                <thead>
+                    <tr>
+                        <th>n</th>
+                        <th>xₙ</th>
+                        <th>g(xₙ)</th>
+                        <th>Error (%)</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaResultados"></tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
     <br>
     <br>
     <br>
-    <!--Aqui footer-->
+
+    <!-- Footer -->
 
     <footer>
+
         <div class="container container-1">
+
             <div class="row row-1">
+
                 <div class="col">
+
                     <h3>Links</h3>
+
                     <ul>
                         <li><a class="a-1" href="./index.html">Inicio</a></li>
                         <li><a class="a-1" href="./ejercicios.html">Ejercicios</a></li>
                         <li><a class="a-1" href="#">Redes Sociales</a></li>
                     </ul>
+
                 </div>
+
                 <div class="col">
+
                     <h3>Contacto</h3>
+
                     <p>Dirección: UNAM FES ARAGÓN.</p>
                     <p>Carrera: Ingenieria en Computación</p>
                     <p>Correo electronico: telekirkies@gmail.com</p>
+
                 </div>
+
                 <div class="col">
+
                     <h3>Participantes del equipo</h3>
+
                     <p>Aguilera Villavicencio Hayat</p>
                     <p>Cervantes Márquez Joan Antonio</p>
                     <p>Casarrubias Peñaloza Valeria Guadalupe</p>
@@ -205,28 +274,49 @@
                     <p>Garduño Muñoa Allison Daniela</p>
                     <p>Luque Mendoza David</p>
                     <p>Zamora Tierrablanca Saúl Isai</p>
+
                 </div>
 
-                <!--Redes sociales-->
+                <!-- Redes sociales -->
 
                 <div class="redes-sociales">
-                    <a href="https://www.facebook.com/share/19FYYNyHim/" class="red-social facebook" target="_blank">
+
+                    <a href="https://www.facebook.com/share/19FYYNyHim/"
+                        class="red-social facebook" target="_blank">
                         <i class="fa-brands fa-facebook-f"></i>
                     </a>
+
                     <a href="https://www.instagram.com/numerica.exe?utm_source=ig_web_button_share_sheet&stkn=ZDNlZDc0MzIxNw=="
                         class="red-social instagram" target="_blank">
                         <i class="fa-brands fa-instagram"></i>
                     </a>
+
                     <a href="#" class="red-social youtube" target="_blank">
                         <i class="fa-brands fa-youtube"></i>
                     </a>
+
                 </div>
+
             </div>
         </div>
+
     </footer>
 
-    <!--js para la funcion de la pagina-->
+    <!-- JavaScript -->
+
     <script src="./js/bootstrap.bundle.min.js"></script>
+
+    <!-- Librería para evaluar funciones -->
     <script src="https://cdn.jsdelivr.net/npm/mathjs@14/lib/browser/math.js"></script>
-    <script src="scriptDos.js?v=4"></script>
+
+    <!-- Librería para las gráficas -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Funciones generales para graficar -->
+    <script src="graficas.js"></script>
+
+    <!-- Código del método de punto fijo -->
+    <script src="scriptDos.js?v=5"></script>
+
+</body>
 </html>
