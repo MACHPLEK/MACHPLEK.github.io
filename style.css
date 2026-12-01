@@ -1459,3 +1459,60 @@ ul li {
 }
 
 
+/* Bordes y formato de la tabla de Lagrange */
+#tablaProcedimiento {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    table-layout: auto;
+    margin-top: 15px;
+    background: #ffffff;
+}
+
+#tablaProcedimiento th,
+#tablaProcedimiento td {
+    border: 1px solid #b9dcec;
+    padding: 14px 18px;
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+/* Encabezados */
+#tablaProcedimiento th {
+    background: #4fa9d8;
+    color: #ffffff;
+    font-weight: 700;
+    border: 1px solid #267eaf;
+}
+
+/* Filas */
+#tablaProcedimiento tbody tr:nth-child(even) {
+    background: #eef8fd;
+}
+
+#tablaProcedimiento tbody tr:hover {
+    background: #dff2ff;
+}
+
+/* Contenedor con desplazamiento horizontal */
+#tablaProcedimiento {
+    margin-bottom: 15px;
+}
+
+.tabla-container {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 768px) {
+    #tablaProcedimiento th,
+    #tablaProcedimiento td {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+}
+
+
