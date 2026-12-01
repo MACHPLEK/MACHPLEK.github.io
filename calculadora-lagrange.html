@@ -17,7 +17,6 @@
 <body>
 
     <!-- Navbar -->
-
     <nav class="navbar navbar-expand-lg" style="background-color: #000000;">
         <div class="container-fluid">
 
@@ -63,7 +62,6 @@
         </div>
 
         <!-- Redes sociales -->
-
         <div class="redes-sociales">
 
             <a href="https://www.facebook.com/share/19FYYNyHim/"
@@ -83,25 +81,43 @@
         </div>
     </nav>
 
-
     <br>
     <br>
-
 
     <!-- Calculadora de Lagrange -->
-
     <section class="calculadora">
 
         <h2>Interpolación de Lagrange</h2>
 
         <p class="descripcion">
-            Introduce los puntos conocidos y el valor de x que deseas interpolar.
+            Introduce una función o los puntos conocidos y el valor de x que deseas interpolar.
             El método construirá el polinomio interpolante de Lagrange.
         </p>
 
+        <!-- Funcion original -->
+        <div class="campo">
+
+            <label for="funcionLagrange">
+                Función original f(x)
+            </label>
+
+            <input type="text" id="funcionLagrange"
+                placeholder="Ejemplo: x^2 + 2*x + 1">
+
+            <small style="color: #666; display: block; margin-top: 8px;">
+                Puedes escribir operaciones como x^2, sin(x), cos(x), sqrt(x), exp(x) o ln(x).
+            </small>
+
+            <button type="button" class="btn-agregar"
+                onclick="rellenarValoresFuncion()">
+
+                Generar valores de f(x)
+
+            </button>
+
+        </div>
 
         <!-- Tabla de puntos -->
-
         <div class="campo">
 
             <label>Datos de interpolación</label>
@@ -123,14 +139,17 @@
 
                         <tr>
                             <td>1</td>
+
                             <td>
                                 <input type="number" class="dato-x"
                                     step="any" placeholder="x₀">
                             </td>
+
                             <td>
                                 <input type="number" class="dato-y"
                                     step="any" placeholder="f(x₀)">
                             </td>
+
                             <td>
                                 <button type="button" class="btn-eliminar"
                                     onclick="eliminarPunto(this)" disabled>
@@ -141,14 +160,17 @@
 
                         <tr>
                             <td>2</td>
+
                             <td>
                                 <input type="number" class="dato-x"
                                     step="any" placeholder="x₁">
                             </td>
+
                             <td>
                                 <input type="number" class="dato-y"
                                     step="any" placeholder="f(x₁)">
                             </td>
+
                             <td>
                                 <button type="button" class="btn-eliminar"
                                     onclick="eliminarPunto(this)" disabled>
@@ -163,15 +185,16 @@
 
             </div>
 
-            <button type="button" class="btn-agregar" onclick="agregarPunto()">
+            <button type="button" class="btn-agregar"
+                onclick="agregarPunto()">
+
                 + Agregar punto
+
             </button>
 
         </div>
 
-
         <!-- Valor a interpolar -->
-
         <div class="formulario">
 
             <div class="campo">
@@ -191,14 +214,10 @@
 
         </div>
 
-
         <!-- Mensaje -->
-
         <div id="mensaje"></div>
 
-
         <!-- Resultado -->
-
         <div id="resultado" class="resultado" style="display: none;">
 
             <h3>Resultado</h3>
@@ -221,9 +240,7 @@
 
         </div>
 
-
         <!-- Tabla de procedimiento -->
-
         <div class="tabla-container">
 
             <h3>Procedimiento</h3>
@@ -247,14 +264,11 @@
 
     </section>
 
-
     <br>
     <br>
     <br>
-
 
     <!-- Footer -->
-
     <footer>
 
         <div class="container container-1">
@@ -321,10 +335,11 @@
 
     </footer>
 
-
     <!-- JavaScript -->
-
     <script src="./js/bootstrap.bundle.min.js"></script>
+
+    <!-- Librería para evaluar funciones matemáticas -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjs@14/lib/browser/math.js"></script>
 
     <!-- Librería para las gráficas -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
