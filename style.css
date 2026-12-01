@@ -1516,3 +1516,65 @@ ul li {
 }
 
 
+
+/* =========================================
+   TABLA DE RESULTADOS DE SIMPSON
+   ========================================= */
+
+#tablaSimpson {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    table-layout: auto;
+    margin-top: 20px;
+    background-color: #ffffff;
+    text-align: center;
+    border: 1px solid #b9dcec;
+}
+
+#tablaSimpson th {
+    background-color: #4fa9d8;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 16px 20px;
+    border: 1px solid #267eaf;
+    white-space: nowrap;
+    text-align: center;
+}
+
+#tablaSimpson td {
+    padding: 14px 20px;
+    border: 1px solid #d5e7f2;
+    color: #222222;
+    text-align: center;
+    white-space: nowrap;
+}
+
+#tablaSimpson tbody tr:nth-child(even) {
+    background-color: #eef8fd;
+}
+
+#tablaSimpson tbody tr:hover {
+    background-color: #dff2ff;
+}
+
+/* Contenedor de la tabla */
+.calculadora .tabla-container {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 25px;
+    overflow-x: auto;
+    border-radius: 12px;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 768px) {
+
+    #tablaSimpson th,
+    #tablaSimpson td {
+        padding: 11px 14px;
+        font-size: 13px;
+    }
+
+}
