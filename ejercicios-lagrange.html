@@ -239,6 +239,146 @@
 </section>
     <br>
 
+    <!-- ========================================== -->
+<!-- INTERPOLACIÓN POLINOMIAL DE LAGRANGE       -->
+<!-- ========================================== -->
+<section class="ejercicios-abiertos">
+    <h2>Interpolación Polinomial de Lagrange</h2>
+
+    <!-- LAGRANGE - EJERCICIO 1 -->
+    <article class="ejercicio-abierto">
+        <h3>Ejercicio 1</h3>
+
+        <p>
+            Calcula la interpolación polinomial de Lagrange de segundo grado para aproximar f(4) a partir de los puntos dados.
+        </p>
+
+        <div class="funcion-ejercicio">
+            P₂(x) = x² - x + 4 | Aproximar f(4)
+        </div>
+
+        <p><strong>Grado:</strong> Segundo grado (n = 2)</p>
+        <p><strong>Punto a evaluar:</strong> x = 4</p>
+
+        <h4>Polinomios base de Lagrange en x = 4</h4>
+        <p>L₀(4) = -0.125 | L₁(4) = 0.750 | L₂(4) = 0.375</p>
+
+        <h4>Tabla de datos y evaluación</h4>
+        <div class="tabla-ejercicio">
+            <table>
+                <thead>
+                    <tr>
+                        <th>k</th>
+                        <th>xₖ</th>
+                        <th>f(xₖ)</th>
+                        <th>Lₖ(4)</th>
+                        <th>f(xₖ) · Lₖ(4)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>0</td><td>1</td><td>4</td><td>-0.125</td><td>-0.500</td></tr>
+                    <tr><td>1</td><td>3</td><td>10</td><td>0.750</td><td>7.500</td></tr>
+                    <tr><td>2</td><td>5</td><td>24</td><td>0.375</td><td>9.000</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="resultado-ejercicio">
+            <strong>Conclusión:</strong>
+            El valor interpolado obtenido mediante el polinomio de Lagrange de segundo grado es f(4) = P₂(4) = 16.
+        </div>
+    </article>
+
+    <!-- LAGRANGE - EJERCICIO 2 -->
+    <article class="ejercicio-abierto">
+        <h3>Ejercicio 2</h3>
+
+        <p>
+            Realiza la interpolación polinomial de Lagrange de segundo grado con puntos no equidistantes para aproximar f(3.5).
+        </p>
+
+        <div class="funcion-ejercicio">
+            P₂(x) = (2/3)x² + (8/3)x + 2 | Aproximar f(3.5)
+        </div>
+
+        <p><strong>Grado:</strong> Segundo grado (puntos no equidistantes)</p>
+        <p><strong>Punto a evaluar:</strong> x = 3.5</p>
+
+        <h4>Polinomios base de Lagrange en x = 3.5</h4>
+        <p>L₀(3.5) = -0.225 | L₁(3.5) = 0.875 | L₂(3.5) = 0.350</p>
+
+        <h4>Tabla de datos y evaluación</h4>
+        <div class="tabla-ejercicio">
+            <table>
+                <thead>
+                    <tr>
+                        <th>k</th>
+                        <th>xₖ</th>
+                        <th>f(xₖ)</th>
+                        <th>Lₖ(3.5)</th>
+                        <th>f(xₖ) · Lₖ(3.5)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>0</td><td>0</td><td>2</td><td>-0.225</td><td>-0.450</td></tr>
+                    <tr><td>1</td><td>2</td><td>10</td><td>0.875</td><td>8.750</td></tr>
+                    <tr><td>2</td><td>5</td><td>32</td><td>0.350</td><td>11.200</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="resultado-ejercicio">
+            <strong>Conclusión:</strong>
+            El valor interpolado obtenido para puntos no equidistantes es f(3.5) = P₂(3.5) = 19.5.
+        </div>
+    </article>
+
+    <!-- LAGRANGE - EJERCICIO 3 -->
+    <article class="ejercicio-abierto">
+        <h3>Ejercicio 3</h3>
+
+        <p>
+            Calcula la interpolación polinomial de Lagrange de tercer grado para aproximar f(2.5) a partir de los cuatro puntos dados.
+        </p>
+
+        <div class="funcion-ejercicio">
+            P₃(x) = (5/4)x³ - (1/4)x² + x + 1 | Aproximar f(2.5)
+        </div>
+
+        <p><strong>Grado:</strong> Tercer grado (n = 3)</p>
+        <p><strong>Punto a evaluar:</strong> x = 2.5</p>
+
+        <h4>Polinomios base de Lagrange en x = 2.5</h4>
+        <p>L₀(2.5) = 0.140625 | L₁(2.5) = -0.625000 | L₂(2.5) = 1.406250 | L₃(2.5) = 0.078125</p>
+
+        <h4>Tabla de datos y evaluación</h4>
+        <div class="tabla-ejercicio">
+            <table>
+                <thead>
+                    <tr>
+                        <th>k</th>
+                        <th>xₖ</th>
+                        <th>f(xₖ)</th>
+                        <th>Lₖ(2.5)</th>
+                        <th>f(xₖ) · Lₖ(2.5)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>0</td><td>0</td><td>1</td><td>0.140625</td><td>0.140625</td></tr>
+                    <tr><td>1</td><td>1</td><td>3</td><td>-0.625000</td><td>-1.875000</td></tr>
+                    <tr><td>2</td><td>2</td><td>13</td><td>1.406250</td><td>18.281250</td></tr>
+                    <tr><td>3</td><td>4</td><td>91</td><td>0.078125</td><td>7.109375</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="resultado-ejercicio">
+            <strong>Conclusión:</strong>
+            El valor interpolado obtenido mediante el polinomio de Lagrange de tercer grado es f(2.5) = P₃(2.5) = 23.65625.
+        </div>
+    </article>
+</section>
+
     <!-- FOOTER -->
     <footer>
         <div class="container container-1">
