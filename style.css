@@ -1261,3 +1261,201 @@ ul li {
     background-color: #ffffff;
     color: #2879b9;
 }
+
+
+/* =========================================
+   DISEÑO DE LA CALCULADORA DE LAGRANGE
+   ========================================= */
+
+/* Tabla para introducir los puntos */
+#tablaPuntos {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    text-align: center;
+}
+
+#tablaPuntos th {
+    color: #173b70;
+    font-weight: 700;
+    padding: 12px;
+    background: #eaf6ff;
+    border-bottom: 2px solid #cceafa;
+}
+
+#tablaPuntos td {
+    padding: 3px 8px;
+    color: #222;
+}
+
+#tablaPuntos td:first-child {
+    font-weight: 700;
+    color: #1677b8;
+    width: 55px;
+}
+
+#tablaPuntos input {
+    width: 100%;
+    min-width: 130px;
+    padding: 13px 15px;
+    border: 1px solid #b9dcec;
+    border-radius: 12px;
+    background: #f8fcff;
+    font-size: 15px;
+    transition: 0.25s ease;
+}
+
+#tablaPuntos input:focus {
+    outline: none;
+    border-color: #4fa9d8;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(79, 169, 216, 0.15);
+}
+
+/* Botón para agregar puntos */
+.btn-agregar {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    border: 1px dashed #4fa9d8;
+    border-radius: 12px;
+    background: #eef8fd;
+    color: #1677b8;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.btn-agregar:hover {
+    background: #dff2ff;
+    border-style: solid;
+    transform: translateY(-2px);
+}
+
+/* Botón para eliminar puntos */
+.btn-eliminar {
+    padding: 9px 13px;
+    border: 1px solid #e7a4b3;
+    border-radius: 9px;
+    background: #fff3f5;
+    color: #c45d75;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-eliminar:hover:not(:disabled) {
+    background: #e28c9e;
+    color: white;
+}
+
+.btn-eliminar:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+/* Espaciado de los campos */
+.calculadora .campo {
+    margin-bottom: 22px;
+}
+
+.calculadora .formulario {
+    margin-top: 20px;
+}
+
+/* Botón calcular */
+.calculadora .formulario button {
+    background: linear-gradient(135deg, #4fa9d8, #267eaf);
+    border-radius: 12px;
+    letter-spacing: 1px;
+}
+
+.calculadora .formulario button:hover {
+    background: linear-gradient(135deg, #267eaf, #173b70);
+}
+
+/* Resultado */
+#resultado {
+    border-left: 5px solid #4fa9d8;
+    background: linear-gradient(135deg, #f5fbff, #eaf6ff);
+    padding: 25px;
+    border-radius: 14px;
+    margin-top: 30px;
+}
+
+#resultado h3 {
+    color: #173b70;
+}
+
+#polinomio {
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid #d8e9f7;
+    border-radius: 10px;
+    color: #1677b8;
+    font-weight: 600;
+}
+
+/* Tabla del procedimiento */
+#tablaProcedimiento {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #ffffff;
+    text-align: center;
+}
+
+#tablaProcedimiento th {
+    background: #4fa9d8;
+    color: #ffffff;
+    padding: 14px 12px;
+    white-space: nowrap;
+}
+
+#tablaProcedimiento td {
+    padding: 12px;
+    border-bottom: 1px solid #dcecf5;
+    color: #222222;
+}
+
+#tablaProcedimiento tbody tr:nth-child(even) {
+    background: #f2f9fd;
+}
+
+#tablaProcedimiento tbody tr:hover {
+    background: #e5f4fc;
+}
+
+/* Mensajes de validación */
+#mensaje {
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 768px) {
+    #tablaPuntos {
+        min-width: 580px;
+    }
+
+    #tablaPuntos th,
+    #tablaPuntos td {
+        padding: 7px 5px;
+    }
+
+    .btn-eliminar {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    #resultado {
+        padding: 16px;
+    }
+}
+
+
